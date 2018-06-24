@@ -1,1 +1,1 @@
-Is there something missing from the documentation? Do you see a problem with the documentation? Add a [new issue](https://github.com/cknightdevelopment/ng-form-rules/issues/new) and we will get to work on it. Thank you!
+Is there something missing from the documentation? Do you see a problem with the documentation? Add a [new issue](https://github.com/cknightdevelopment/ng-form-rules/issues/new) and we will get to work on it. Or better yet, submit a pull request. Thank you!
