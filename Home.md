@@ -26,4 +26,4 @@ We have fully [working examples](https://github.com/cknightdevelopment/ng-form-r
 * FAQ
 
 <!-- LINKS -->
-[link-readme]:https://github.com/cknightdevelopment/ng-form-rules#getting-started
+[link-readme]:https://github.com/cknightdevelopment/ng-form-rules
