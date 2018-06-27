@@ -1,5 +1,9 @@
 Welcome to the `ng-form-rules` wiki!
 
+### I'm new here
+
+We encourage you to first see our README. This will get you acquainted with `ng-form-rules` at a high level and provide information on how to install, describe what this library does/doesn't do, how to get started, etc.
+
 ### Examples
 
 We have fully [working examples](https://github.com/cknightdevelopment/ng-form-rules#examples)
