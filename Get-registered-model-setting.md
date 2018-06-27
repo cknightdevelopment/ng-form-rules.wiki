@@ -1,1 +1,0 @@
-Get registered model setting
