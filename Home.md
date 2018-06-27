@@ -1,10 +1,10 @@
 Welcome to the `ng-form-rules` wiki!
 
-#### Examples
+### Examples
 
 We have fully [working examples](https://github.com/cknightdevelopment/ng-form-rules#examples)
 
-#### Suggested Reading Order
+### Suggested Reading Order
 
 1. Architecture overview
 2. Model settings
@@ -14,7 +14,7 @@ We have fully [working examples](https://github.com/cknightdevelopment/ng-form-r
 6. Dependency properties
 7. Create form using model settings
 
-#### As Needed Learning
+### AdditionalTopics
 
 * Add array item to existing form
 * Extend validators
