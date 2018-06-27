@@ -28,9 +28,9 @@ This creates the top-level `FormGroup` to use in your template, which contains c
 
 <!-- LINKS -->
 [link-reactive-forms]: https://angular.io/guide/reactive-forms
-[link-model-settings]: model-settings.md
-[link-properties]: properties.md
-[link-tests]: tests.md
-[link-registering-model-settings]: registering-model-settings.md
-[link-dependency-properties]: dependency-properties.md
-[link-extend-validators]: extend-validators.md
+[link-model-settings]: https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
+[link-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/properties
+[link-tests]: https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
+[link-registering-model-settings]: https://github.com/cknightdevelopment/ng-form-rules/wiki/registering-model-settings
+[link-dependency-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/dependency-properties
+[link-extend-validators]: https://github.com/cknightdevelopment/ng-form-rules/wiki/extend-validators
