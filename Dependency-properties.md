@@ -4,7 +4,7 @@ The validity or editability of a property often depends upon the values of other
 
 When the value of a dependency property changes, it triggers that rule's test to be processed. This in turn re-evaluates the property's validity or editability.
 
-### Types of Dependency Properties
+### Types of dependency properties
 
 ```typescript
 interface Person {
@@ -45,7 +45,7 @@ Car array item make depends on job title
 * `../job.title`
 * `/job.title`
 
-### Example in Code
+### Show me the code
 
 ```typescript
 const settings = AdhocModelSettings.create<Person>(builder => {
