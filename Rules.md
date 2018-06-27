@@ -1,5 +1,9 @@
 ### Overview
 
+Dictate if tests pass or fail
+
+### Details
+
 RuleSet
 * RuleGroup
   * any
@@ -11,6 +15,4 @@ RuleSet
   * options
     * dependency properties
 
-### Creating Rules
-
-builder stuff
+### Show me the code
