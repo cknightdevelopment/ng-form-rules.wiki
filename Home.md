@@ -2,7 +2,7 @@ Welcome to the `ng-form-rules` wiki!
 
 ### I'm new here
 
-We encourage you to first see our README. This will get you acquainted with `ng-form-rules` at a high level and provide information on how to install, describe what this library does/doesn't do, how to get started, etc.
+We encourage you to first [view our README file][link-readme]. This will get you acquainted with `ng-form-rules` at a high level and provide basic information on how to install, describe what this library does and does not do, how to get started, etc.
 
 ### Examples
 
@@ -24,3 +24,6 @@ We have fully [working examples](https://github.com/cknightdevelopment/ng-form-r
 * Extend validators
 * Tracing
 * FAQ
+
+<!-- LINKS -->
+[link-readme]:https://github.com/cknightdevelopment/ng-form-rules#getting-started
