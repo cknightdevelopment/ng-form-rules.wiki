@@ -16,7 +16,7 @@ We encourage you to first [view our README file][link-readme]. This will get you
 6. [Dependency properties][link-dependency-properties]
 7. [Create form using model settings][link-create-form-using-model-settings]
 
-### AdditionalTopics
+### Additional Topics
 
 * [Add array item to existing form][link-add-array-item-to-existing-form]
 * [Extend validators][link-extend-validators]
