@@ -2,7 +2,7 @@
 
 Rule sets dictate whether a [test][link-tests] passes or fails. Tests have two collections of rule sets, checks and conditions. A rule set will be either a rule implemented as `Rule<T>` or a rule group implemented as `RuleGroup<T>`.
 
-### Rule
+#### Rule
 
 Rules are created by using `rule()` or `ruleAsync()` from `ModelSettingsBuilder`. These both take a function that serves as the actual logic of the rule. This function will receive contextual data from the form and return a `boolean` (or `Observable<boolean>` for `ruleAsync()`) that says if the rule passed. The function will receive two contextual data items:
 
@@ -21,8 +21,7 @@ Rules are created by using `rule()` or `ruleAsync()` from `ModelSettingsBuilder`
  }
  ```
 
-
-### Rule Group
+#### Rule Group
 
 Rule groups are created by using `ruleGroup()` from `ModelSettingsBuilder`, which takes an array of rule sets. Remembering that a rule set can be either a rule or a rule group, this means that rule groups can be nested infinitely, allowing for ultimate control and flexibility. `ruleGroup()` can also take an optional second parameter that can further configure the rule group, namely whether all the rule sets must pass in order for the group itself to pass.
 
