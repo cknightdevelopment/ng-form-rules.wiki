@@ -1,5 +1,10 @@
-One of the core tenants of `ng-form-rules` is to integrate seamlessly with Angular reactive forms functionality. We never want to block you from being able to get your work done. This means allowing you to manipulate and inspect the form that `ng-form-rules` creates for you. `ng-form-rules` is able to handle many scenarios and use cases, but we know that that every project has unique requirements and constraints, and we strive to leave the door open for developers.
+### Overview
 
-One crucial aspect of this is being able to add your own custom (or Angular's built in) validators and async validators to the ones created by `ng-form-rules`. To assist with this we have included `extendValidator()` and `extendAsyncValidator()` to the `ReactiveFormsRuleService`. Simply pass it the form control you want to extend the validators for and then the validator(s) you want to add.
+`ng-form-rules` aims to integrate seamlessly with [Angular reactive forms][link-angular-reactive-forms] and never block you from getting your work done. While `ng-form-rules` can handle most scenarios and use cases we also know that that every project has unique requirements and constraints. We leave the door open for your to extend the functionality as you need it. This entails allowing you to manipulate the `FormGroup` we create.
 
-TODO: example link
+### Extending validators
+
+You can add custom (or Angular's built in) validators alongside ones created by `ng-form-rules` based on your model settings by calling `extendValidator()` or `extendAsyncValidator()` from `ReactiveFormsRuleService`. Simply pass these functions the form control you want to extend the validators for and the validators you want to add.
+
+<!-- LINKS -->
+[link-angular-reactive-forms]: https://angular.io/guide/reactive-forms
