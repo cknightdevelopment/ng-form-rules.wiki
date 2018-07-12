@@ -9,6 +9,8 @@ Tracing allows you to view many of the actions that `ng-form-rules` performs. Th
 * Syncronous property tests results (validity and editability)
 * Asyncronous property test results (validity and editability)
 
+These actions will be logged to the JavaScript console in your browser.
+
 ### How to enable tracing
 
 To enable tracing add the `TRACE_SETTINGS_TOKEN` with a truthy value to the list of providers in your Angular module.
