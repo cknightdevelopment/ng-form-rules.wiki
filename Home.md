@@ -4,8 +4,6 @@ Welcome to the `ng-form-rules` wiki!
 
 We encourage you to first [view our README file][link-readme]. This will get you acquainted with `ng-form-rules` at a high level and provide basic information on how to install, describe what this library does and does not do, how to get started, etc.
 
-### [Examples][link-examples]
-
 ### Suggested Reading Order
 
 1. [Architecture overview][link-architecture-overview]
@@ -22,6 +20,8 @@ We encourage you to first [view our README file][link-readme]. This will get you
 * [Extend validators][link-extend-validators]
 * [Tracing][link-tracing]
 * [FAQ][link-faq]
+
+### [Examples][link-examples]
 
 <!-- LINKS -->
 [link-readme]:https://github.com/cknightdevelopment/ng-form-rules
