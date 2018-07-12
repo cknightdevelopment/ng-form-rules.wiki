@@ -1,5 +1,15 @@
-Describe need to add/remove/re-arrange array items. 
+### Overview
 
-Dependency property update subscriptions
+While working with array in a form you will often want to add/push additional items to the array. However, with `ng-form-rules` you will also want to have the added items to have the configuration for the array item property in the model settings. 
 
-code
+:information_source: We will take care of adjusting any value change subscriptions of dependency properties for you (e.g. if you have a dependency property on the 3rd item of an array)
+
+### Details
+
+You can add an item to a form array and have it take on your configurations by calling `addArrayItemPropertyControl()` on `ReactiveFormsRuleService`. This function takes 4 parameters (2 optional):
+
+1. `property` - Instance of the `ArrayItemProperty<T>` for the array item you are adding. This can be retrieved by getting the property you are wanting from an instance of the model settings being used by the form.
+2. `parentFormArray` - `FormArray` instance you want the array item added to
+3. (optional) `initialValue` - Initial value for the array item
+4. (optional) `options` - Additional options controlling how the array item is added. Currently just the index you want to insert at (default is at the end of the array)
+
