@@ -1,31 +1,33 @@
 ### Overview
 
-Rule sets dictate whether a [test][link-tests] passes or fails. Tests have two collections of rule sets, checks and conditions. A rule set will be either a rule implemented as `Rule<T>` or a rule group implemented as `RuleGroup<T>`.
+Rule sets dictate if a [test][link-tests] passes or fails. Tests have two collections of rule sets, one for checks and one for conditions. A rule set can be either a _rule_ implemented as `Rule<T>` or a _rule group_ implemented as `RuleGroup<T>`.
 
 #### Rule
 
-Rules are created by using `rule()` or `ruleAsync()` from `ModelSettingsBuilder`. These both take a function that serves as the actual logic of the rule. This function will receive contextual data from the form and return a `boolean` (or `Observable<boolean>` for `ruleAsync()`) that says if the rule passed. The function will receive two contextual data items:
+Rules are created by calling `rule()` or `ruleAsync()` from `ModelSettingsBuilder`, which each take a function as a parameter. This function will serve as the logic for the rule. It will receive contextual data from the form as parameters and return a `boolean` (or `Observable<boolean>` for `ruleAsync()`) determining if the rule passed. The function receives two pieces of contextual data:
 
-* Data one level _up_ from the property (the property's parent)
-* Data from the root of the form
+* Data from one level _up_ in the form. This will be the data of the `FormGroup` or `FormArray` that the property's form control belongs to.
+* Data from the root of the form (the data for the entire form)
 
- Having these pieces of data available allows you to use any property in the form within your logic. `rule()` and `ruleAsync()` can also take an optional second parameter that can further configure the rule, namely defining the rule's [dependency properties][link-dependency-properties].
+ With this contextual data you could potentially use any data property in the form as part of your rule's logic. 
  
- Here is pseudo example:
+ `rule()` and `ruleAsync()` can also take an optional second parameter to further configure the rule, namely defining the rule's dependency properties. We have an [entire page on dependency properties][link-dependency-properties], for now just know they are the properties that your rule can listen for value changes to and react by re-evaluating your rule.
+ 
+ Here is pseudo-code example:
  
  ```typescript
  builder.rule((address, person) => {
     return address.city == "Los Angeles" && person.age == 30;
   }, { 
-  dependencyProperties: ['depPropertyName'] 
+  dependencyProperties: ['../age'] 
  }
  ```
 
 #### Rule Group
 
-Rule groups are created by using `ruleGroup()` from `ModelSettingsBuilder`, which takes an array of rule sets. Remembering that a rule set can be either a rule or a rule group, this means that rule groups can be nested infinitely, allowing for ultimate control and flexibility. `ruleGroup()` can also take an optional second parameter that can further configure the rule group, namely whether all the rule sets must pass in order for the group itself to pass.
+Rule groups are created by calling `ruleGroup()` from `ModelSettingsBuilder`, which takes an array of rule sets as a parameter. Since a rule set will be either a _rule_ or a _rule group_ this means that rule groups can be nested infinitely, allowing for ultimate control and flexibility. `ruleGroup()` can also take an optional second parameter to further configure the rule group, namely whether all its rule sets must pass in order for the group itself to pass (versus just requiring one to pass).
 
- Here is pseudo example:
+ Here is pseudo-code example:
  
  ```typescript
 builder.ruleGroup([
@@ -38,70 +40,17 @@ builder.ruleGroup([
 
 ### Example
 
-Let's look at a scenario and create some rules and rule groups:
+Let's take the following scenario and create some rule sets:
 
-> You are willing to show a rental apartment to a potential renter if they meet these requirements:
+> You own an apartment and are looking to rent it out. You are willing to show the apartment to a potential renter if they meet these requirements:
 > * Not a convicted felon 
 > * **AND**
->     * Has good credit score, no pets, and does not smoke
+>     * Has a good credit score, has no pets, and does not smoke
 >     * **OR**
 >     * Has full year rent payment upfront
 
-
-
 Here is how this logic would be expressed in a [model setting][link-model-settings] using rules and rule groups:
 
-```typescript
-// model representing our data
-interface RentalApartment {
-  // determines if the rental is shown
-  show: boolean;
-
-  convictedFelon: boolean;
-  pets: boolean;
-  smokes: boolean;
-  goodCreditScore: boolean;
-  fullYearRentPayment: boolean;
-}
-
-const settings = AdhocModelSettings.create<RentalApartment>(builder => {
-  return [
-    builder.property('show', prop => {
-      prop.valid.push(builder.validTest<RentalApartment>(
-        'Cannot show rental.',
-        builder.ruleGroup(
-          [
-            // not convicted fellon
-            builder.rule(x => !x.convictedFelon, { dependencyProperties: ['convictedFelon'] }),
-            builder.ruleGroup(
-              [
-                // has full year's rent
-                builder.rule(x => x.fullYearRentPayment, { dependencyProperties: ['fullYearRentPayment'] }),
-                builder.ruleGroup(
-                  [
-                    // has good credit score
-                    builder.rule(x => x.goodCreditScore, { dependencyProperties: ['goodCreditScore'] }),
-                    // no pets
-                    builder.rule(x => !x.pets, { dependencyProperties: ['pets'] }),
-                    // non-smoker
-                    builder.rule(x => !x.smokes, { dependencyProperties: ['smokes'] })
-                  ],
-                  { resultRequirements: ResultsPassRequirement.AllPass }
-                )
-              ],
-              { resultRequirements: ResultsPassRequirement.AnyPass })
-          ],
-          { resultRequirements: ResultsPassRequirement.AllPass })
-      ));
-    }),
-    builder.property('convictedFelon'),
-    builder.property('pets'),
-    builder.property('smokes'),
-    builder.property('goodCreditScore'),
-    builder.property('fullYearRentPayment')
-  ];
-});
-```
 
 <!-- LINKS -->
 [link-tests]:https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
