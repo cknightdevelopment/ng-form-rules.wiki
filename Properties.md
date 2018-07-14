@@ -1,31 +1,42 @@
 ### Overview
 
-Properties represent the controls that will be in your form. When a form group is created from a model settings instance, each property in the model setting will be generated as either a `FormControl`, `FormGroup`, or `FormArray` depending on how the property is configured. Property can be a simple type (e.g. string), complex type (e.g. a person with name and age), or an array. 
-
-Each property will have a name, validity tests, and editability tests. If the property is a complex property, you can set it's `properties` property to an array of properties. If a property represents an array item you can assign an array item property to its `arrayItemProperty`.
+Properties represent the form controls that will be in your Angular reactive form. When a [`FormGroup` is created from a model settings instance][link-create-form-using-model-settings], each property in the model setting will be generated as either a `FormControl`, `FormGroup`, or `FormArray` depending on how it is configured. Properties can be a simple type (e.g. string), complex type (e.g. a person with name and age), or an array. Each property will have a name, [validity tests, and editability tests][link-tests].
 
 ### Details
 
-Most properties are created by calling `property()` from `ModelSettingsBuilder`. This function takes the name of the property and an optional extension function. The extension function takes the newly created property as a parameter, which you can then use to manipulate it. The name of the property is strongly typed and must be the name of a property of the type for the model settings (or of it's parent property).
+Most properties will be created by calling `property()` from `ModelSettingsBuilder`. This function takes as parameters the name of the property and an optional extension function. This extension function takes as a parameter the newly created property, which you can use to assign your property's [tests][link-tests] and other settings. The property's name is strongly typed against the property names of the type for the [model setting][link-model-settings] or parent property it belongs to.
 
-Properties that represent an array item does not have a name. Therefore, we use `arrayItemProperty()` from `ModelSettingsBuilder` to create an `ArrayItemProperty<T>`. This function is exactly the same except that it does not take a property name as a parameter.
+If the property is a complex property (e.g. person object with name and age properties) you will assign its `properties` to an array of properties. 
 
+If a property is an array you will assign its `arrayItemProperty` to an instance of `ArrayItemProperty<T>`, which is created by calling `arrayItemProperty()` from `ModelSettingsBuilder`. This function is exactly the same as `property()` except that it does not take a property name as a parameter. This is because an array item does not have a name, but rather is just located at an index within the array it belongs to.
 
-#### Value change subscriptions
+### Value change subscription options
 
-:information_source: You may want to first read about tests and rule sets before continuing on to this section
+:information_source: We encourage you first learn about [tests][link-tests] and [rule sets][link-rule-sets] before continuing on to this section.
 
-Sometimes when a property has a test with an asynchronous rule you do not want it to _fire_ right away. You may want to wait a certain amount of time between value changes (e.g. debounce) before the test is executed. You may also want to combine that with an option that says if the value hasn't changed after the user's edits, don't execute the test.
+Sometimes when a property's test has an asynchronous rule you don't want it to execute immediatley after a value change. You may want to wait a certain amount of time between value changes (e.g. debounce) before the test is executed. You may also want to combine this with logic saying that if the value didn't change (e.g. the user typed something quickly and backspaced it out), then don't execute the test at all.
 
-`ng-form-rules` allows you to have fine grain control over these options at the property level. These are set via `valueChangeOptions` on a property, and they can be set at at four different scenarios:
+`ng-form-rules` allows for this fine grain control for each property. These options can be set via the property's `valueChangeOptions`, which allows for configuration at four different levels:
 
 
 | Level                        | Description |
 |------------------------------|-------------|
-| `self.asyncValid`            | Validation triggered by the properties own value change |
-| `self.edit`                  | Editability triggered by the properties own value change |
-| `dependencyProperties.valid` | Validation triggered by one of the property's dependency properties |
-| `dependencyProperties.edit`  | Editability triggered by one of the property's dependency properties |
+| `valueChangeOptions.self.asyncValid`            | Validation triggered by the property's own value change |
+| `valueChangeOptions.self.edit`                  | Editability triggered by the property's own value change |
+| `valueChangeOptions.dependencyProperties.valid` | Validation triggered by one of the property's [dependency properties][link-dependency-properties] |
+| `valueChangeOptions.dependencyProperties.edit`  | Editability triggered by one of the property's [dependency properties][link-dependency-properties] |
+
+For each of these levels two options can be configured:
+
+1. `debounceMilliseconds` - Number of milliseconds to wait between value changes before executing tests.
+2. `distinctUntilChanged` - Only execute tes tests if the value has changed. You would only really ever use this in conjunction with `debounceMilliseconds`.
+
+<!-- LINKS -->
+[link-create-form-using-model-settings]: https://github.com/cknightdevelopment/ng-form-rules/wiki/Create-form-using-model-settings
+[link-tests]: https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
+[link-model-settings]: https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
+[link-rule-sets]: https://github.com/cknightdevelopment/ng-form-rules/wiki/rule-sets
+[link-dependency-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/dependency-properties
 
 
 
