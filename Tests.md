@@ -6,7 +6,7 @@ Each test has a `check` rule set and an optional `condition` rule set (we have a
 
 You can also provide a name and a message (for validation tests only) for your tests. These will be used by Angular reactive forms when a given property's form control fails validation. The `errors` object for the form control will use the name and message for the failed test(s). Here is an example of what the `errors` object could look like for a property:
 
-```json
+```javascript
 {
   "ngFormRules": {
     "message": "My message.", // message of the first test that failed
