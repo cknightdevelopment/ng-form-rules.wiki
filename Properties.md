@@ -12,7 +12,7 @@ If a property is an array you will assign its `arrayItemProperty` to an instance
 
 ### Value change subscription options
 
-:information_source: We encourage you first learn about [tests][link-tests] and [rule sets][link-rule-sets] before continuing on to this section.
+:information_source: We encourage you to first learn about [tests][link-tests] and [rule sets][link-rule-sets] before continuing on to this section.
 
 Sometimes when a property's test has an asynchronous rule you don't want it to execute immediatley after a value change. You may want to wait a certain amount of time between value changes (e.g. debounce) before the test is executed. You may also want to combine this with logic saying that if the value didn't change (e.g. the user typed something quickly and backspaced it out), then don't execute the test at all.
 
