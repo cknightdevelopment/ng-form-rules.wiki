@@ -1,12 +1,41 @@
 ### Overview
 
-Tests dictate if a property is valid or editable. Any property you want to have functionality that controls its form control's validity or editability will have rules. A [property][link-properties] can have two collections of tests, validity tests and editability tests. 
+Tests dictate if a [property][link-properties] is valid and/or editable. If you want logic controlling a form control's validity or editability you will add tests to its corresponding property. A property has two arrays of tests, validity tests and editability tests. 
 
-Each test has a `check` [rule set][link-rule-sets] and an optional `condition` rule set. The `check` rule set determines if the test passes, and the `condition` rule set controls if the `check` rule set should be executed. A test can have a name to help you identify it later on, and tests used for validity will have a message for when its `check` rule set fails.
+Each test has a `check` rule set and an optional `condition` rule set (we have an [entire page covering rule sets][link-rule-sets]). The `check` rule set determines if the test passes, and the `condition` rule set determines if the `check` rule set should be executed. If the `condition` rule set does not pass, then the `check` rule set will not be executed and will automatically pass. 
+
+You can also provide a name and a message (for validation tests only) for your tests. These will be used by Angular reactive forms when a given property's form control fails validation. The `errors` object for the form control will use the name and message for the failed test(s). Here is an example of what the `errors` object could look like for a property:
+
+```json
+{
+  "ngFormRules": {
+    "message": "My message.", // message of the first test that failed
+    "failed": {
+      "myTestName": { // name of test
+        "message": "My message." // message of test
+      },
+      "myOtherTestName": { // name of another test
+        "message": "My other message." // message of another test
+      }
+    }
+  }
+}
+```
+
+:information_source: If you do not provide a name for a test it will be named either `"validTestX"` or `"editTestX"`, where `X` is the ordinal number of the test (e.g. `"validTest0"`)
 
 ### Creating tests
 
-Tests are created by using one of the creation methods from `ModelSettingsBuilder`: `validTest<T>()`, `validNamedTest<T>()`, `editTest<T>()`, or `editNamedTest<T>()`. These functions take a check rule set and an optional condition rule set. The valid test creation methods also take a message. The _named version_ of the test creation functions take a name for the test.
+Tests are created by using one of the test creation functions from `ModelSettingsBuilder`:
+
+* `validTest<T>()`
+* `validNamedTest<T>()`
+* `editTest<T>()`
+* `editNamedTest<T>()`
+
+Each of these functions take as parameters a _check_ rule set and an optional _condition_ rule set. The valid test creation functions also take a message parameter, and the _named versions_ of the functions take a name parameter.
+
+Here are some psuedo-code examples:
 
 ```typescript
 builder.validTest<Person>('My message', checkRuleSet, conditionRuleSet)
@@ -14,10 +43,6 @@ builder.validNamedTest<Person>('my-name', 'Name is required', checkRuleSet, cond
 builder.editTest<Person>(checkRuleSet, conditionRuleSet)
 builder.editNamedTest<Person>('my-name', checkRuleSet, conditionRuleSet)
 ```
-
-### Example
-
-TODO: PUT LINK HERE
 
 <!-- LINKS -->
 [link-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/properties
