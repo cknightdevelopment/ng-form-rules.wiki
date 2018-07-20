@@ -12,6 +12,8 @@ Adhoc model settings are created by calling the static `create<T>()` function fr
 
 #### Registered
 
+[View example][sb-registered]
+
 Registered model settings are created by making a class that extends `AbstractModelSettings<T>`. Your class will need to implement a function named `buildProperties()` that returns an array of properties. Your class, since it extends `AbstractModelSettings<T>`, will have an instance of `ModelSettingsBuilder` named `builder` that it can use configure your model settings.
 
 Once this class is created you register it by adding an entry into the providers of your Angular module. You add a provider for a token named `MODEL_SETTINGS_TOKEN` and make its value an array of instantiated instances of your model settings class(es). The constructor of your model settings class will take a string `name` parameter, which will be used as the key for accessing the registered setting anywhere in your code. You can retrieve the registered model setting by calling `getModelSettings<T>()` from `ReactiveFormsRuleService` with the name you registered under.
@@ -24,3 +26,4 @@ Once this class is created you register it by adding an entry into the providers
 [link-test]:https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
 [link-rule-sets]:https://github.com/cknightdevelopment/ng-form-rules/wiki/rule-sets
 [link-create-form]:https://github.com/cknightdevelopment/ng-form-rules/wiki/Create-form-using-model-settings
+[sb-registered]:https://stackblitz.com/edit/ngfr-registered-settings?file=src%2Fapp%2Fapp.module.ts
