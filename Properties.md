@@ -4,6 +4,8 @@ Properties represent the form controls that will be in your Angular reactive for
 
 ### Details
 
+[View example][sb-properties]
+
 Most properties will be created by calling `property()` from `ModelSettingsBuilder`. This function takes as parameters the name of the property and an optional extension function. This extension function takes as a parameter the newly created property, which you can use to assign your property's [tests][link-tests] and other settings. The property's name is strongly typed against the property names of the type for the [model setting][link-model-settings] or parent property it belongs to.
 
 If the property is a complex property (e.g. person object with name and age properties) you will assign its `properties` to an array of properties. 
@@ -37,6 +39,7 @@ For each of these levels two options can be configured:
 [link-model-settings]: https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
 [link-rule-sets]: https://github.com/cknightdevelopment/ng-form-rules/wiki/rule-sets
 [link-dependency-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/dependency-properties
+[sb-properties]:https://stackblitz.com/edit/ngfr-properties?file=src%2Fapp%2Fapp.component.ts
 
 
 
