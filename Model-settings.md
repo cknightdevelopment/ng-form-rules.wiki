@@ -8,6 +8,8 @@ A model settings object is very simple, it just has a name and an array of prope
 
 #### Adhoc
 
+[View example][sb-adhoc]
+
 Adhoc model settings are created by calling the static `create<T>()` function from `AdhocModelSettings<T>`. It will take a function as a parameter, which receives an instance of `ModelSettingsBuilder` and returns an array of properties. `ModelSettingsBuilder` is a helper class that is used to create [properties][link-properties] and their associated [tests][link-test], [rule sets][link-rule-sets], etc.
 
 #### Registered
@@ -26,4 +28,5 @@ Once this class is created you register it by adding an entry into the providers
 [link-test]:https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
 [link-rule-sets]:https://github.com/cknightdevelopment/ng-form-rules/wiki/rule-sets
 [link-create-form]:https://github.com/cknightdevelopment/ng-form-rules/wiki/Create-form-using-model-settings
+[sb-adhoc]:https://stackblitz.com/edit/ngfr-adhoc-settings?file=src%2Fapp%2Fapp.component.ts
 [sb-registered]:https://stackblitz.com/edit/ngfr-registered-settings?file=src%2Fapp%2Fapp.module.ts
