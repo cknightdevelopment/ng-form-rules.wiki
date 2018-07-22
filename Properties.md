@@ -16,6 +16,8 @@ If a property is an array you will assign its `arrayItemProperty` to an instance
 
 :information_source: We encourage you to first learn about [tests][link-tests] and [rule sets][link-rule-sets] before continuing on to this section.
 
+[View example][sb-value-change-subscription-options]
+
 Sometimes when a property's test has an asynchronous rule you don't want it to execute immediatley after a value change. You may want to wait a certain amount of time between value changes (e.g. debounce) before the test is executed. You may also want to combine this with logic saying that if the value didn't change (e.g. the user typed something quickly and backspaced it out), then don't execute the test at all.
 
 `ng-form-rules` allows for this fine grain control for each property. These options can be set via the property's `valueChangeOptions`, which allows for configuration at four different levels:
@@ -40,6 +42,7 @@ For each of these levels two options can be configured:
 [link-rule-sets]: https://github.com/cknightdevelopment/ng-form-rules/wiki/rule-sets
 [link-dependency-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/dependency-properties
 [sb-properties]:https://stackblitz.com/edit/ngfr-properties?file=src%2Fapp%2Fapp.component.ts
+[sb-value-change-subscription-options]:https://stackblitz.com/edit/ngfr-value-change-subscription-options?file=src%2Fapp%2Fapp.component.ts
 
 
 
