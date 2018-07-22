@@ -13,18 +13,9 @@ These actions will be logged to the JavaScript console in your browser.
 
 ### How to enable tracing
 
+[View example][sb-tracing]
+
 To enable tracing add the `TRACE_SETTINGS_TOKEN` with a truthy value to the list of providers in your Angular module.
 
-```typescript
-...
-import { FormRulesModule, TRACE_SETTINGS_TOKEN } from 'ng-form-rules';
-
-@NgModule({
-  // regular module setup...
-  providers: [
-    // provide the TRACE_SETTINGS_TOKEN with a truthy value
-    { provide: TRACE_SETTINGS_TOKEN, useValue: true },
-  ],
-})
-export class AppModule { }
-```
+<!-- LINKS -->
+[sb-tracing]:https://stackblitz.com/edit/ngfr-tracing?file=src%2Fapp%2Fapp.module.ts
