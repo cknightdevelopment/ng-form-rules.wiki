@@ -42,19 +42,6 @@ builder.ruleGroup([
 });
  ```
 
-### Example
-
-Let's take the following scenario and create some rule sets:
-
-> You own an apartment and are looking to rent it out. You are willing to show the apartment to a potential renter if they meet these requirements:
-> * Not a convicted felon 
-> * **AND**
->     * Has a good credit score, has no pets, and does not smoke
->     * **OR**
->     * Has full year rent payment upfront
-
-Here is how this logic would be expressed in a [model setting][link-model-settings] using rules and rule groups:
-
 
 <!-- LINKS -->
 [link-tests]:https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
