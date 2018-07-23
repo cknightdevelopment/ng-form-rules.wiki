@@ -6,7 +6,7 @@ Welcome to the `ng-form-rules` documentation! Before you get too far _into the w
 
 After looking at the README we encourage you to read our documentation using this suggested reading plan. The topics will build on top of each other and ensure a structured and comprehensive learning process.
 
-1. [Architecture overview][link-architecture-overview]
+1. [Conceptual overview][link-conceptual-overview]
 2. [Model settings][link-model-settings]
 3. [Properties][link-properties]
 4. [Tests][link-tests]
@@ -25,7 +25,7 @@ We have an [extensive set of examples][link-examples] that you can interact with
 <!-- LINKS -->
 [link-readme]:https://github.com/cknightdevelopment/ng-form-rules
 [link-examples]:https://github.com/cknightdevelopment/ng-form-rules#examples
-[link-architecture-overview]:https://github.com/cknightdevelopment/ng-form-rules/wiki/Architecture-overview
+link-conceptual-overview:https://github.com/cknightdevelopment/ng-form-rules/wiki/conceptual-overview
 [link-model-settings]:https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
 [link-properties]:https://github.com/cknightdevelopment/ng-form-rules/wiki/properties
 [link-tests]:https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
