@@ -1,6 +1,6 @@
 ### Overview
 
-`ng-form-rules` makes working with Angular reactive forms easier by providing a simple, powerful, and customizable rule engine library. You describe your data structure and logic, and we will create a form that hooks it all together for you.
+`ng-form-rules` makes working with Angular reactive forms easier by providing a simple, powerful, and customizable rule engine library. You describe your data structure, rules, and logic, and we will create a form that hooks it all together for you.
 
 ### Concepts
 
