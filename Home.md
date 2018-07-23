@@ -20,7 +20,6 @@ After looking at the README we encourage you to read our documentation using thi
 8. [Add array item to existing form][link-add-array-item-to-existing-form]
 9. [Extend validators][link-extend-validators]
 10. [Tracing][link-tracing]
-11. [FAQ][link-faq]
 
 <!-- LINKS -->
 [link-readme]:https://github.com/cknightdevelopment/ng-form-rules
@@ -35,4 +34,3 @@ After looking at the README we encourage you to read our documentation using thi
 [link-add-array-item-to-existing-form]: https://github.com/cknightdevelopment/ng-form-rules/wiki/add-array-item-to-existing-form
 [link-extend-validators]:https://github.com/cknightdevelopment/ng-form-rules/wiki/extend-validators
 [link-tracing]:https://github.com/cknightdevelopment/ng-form-rules/wiki/tracing
-[link-faq]:https://github.com/cknightdevelopment/ng-form-rules/wiki/faq
