@@ -26,7 +26,7 @@ Learn more about [tests][link-tests].
 
 #### Rule sets
 
-Rule sets dictate whether a test passes or fails. Rule sets can have synchronous or asynchronous logic that looks at the state of the form data determines if the test should pass.
+Rule sets dictate whether a test passes or fails. Rule sets can have synchronous or asynchronous logic that looks at the state of the form data and determines if the test should pass.
 
 Learn more about [rule sets][link-rule-sets].
 
