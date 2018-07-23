@@ -26,7 +26,7 @@ You can also provide a name and a message (for validation tests only) for your t
 
 ### Creating tests
 
-[View example][sb-tests]
+:zap: [View example][sb-tests] :zap:
 
 Tests are created by using one of the test creation functions from `ModelSettingsBuilder`:
 
