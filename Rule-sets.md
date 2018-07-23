@@ -4,6 +4,8 @@ Rule sets dictate if a [test][link-tests] passes or fails. Tests have two collec
 
 #### Rule
 
+:zap: [View example][sb-rule] :zap: 
+
 Rules are created by calling `rule()` or `ruleAsync()` from `ModelSettingsBuilder`, which each take a function as a parameter. This function will serve as the logic for the rule. It will receive contextual data from the form as parameters and return a `boolean` (or `Observable<boolean>` for `ruleAsync()`) determining if the rule passed. The function receives two pieces of contextual data:
 
 * Data from one level _up_ in the form. This will be the data of the `FormGroup` or `FormArray` that the property's form control belongs to.
@@ -56,3 +58,4 @@ Here is how this logic would be expressed in a [model setting][link-model-settin
 [link-tests]:https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
 [link-model-settings]:https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
 [link-dependency-properties]:https://github.com/cknightdevelopment/ng-form-rules/wiki/dependency-properties
+[sb-rule]:https://stackblitz.com/edit/ngfr-rule?file=src%2Fapp%2Fapp.component.ts
