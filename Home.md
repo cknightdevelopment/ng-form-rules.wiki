@@ -18,13 +18,11 @@ After looking at the README we encourage you to read our documentation using thi
 10. [Tracing][link-tracing]
 11. [FAQ][link-faq]
 
-### Examples
-
-We have an [extensive set of examples][link-examples] that you can interact with on StackBlitz.
+### [Examples][link-examples]
 
 <!-- LINKS -->
 [link-readme]:https://github.com/cknightdevelopment/ng-form-rules
-[link-examples]:https://github.com/cknightdevelopment/ng-form-rules#examples
+[link-examples]:https://github.com/cknightdevelopment/ng-form-rules/wiki/examples
 [link-conceptual-overview]:https://github.com/cknightdevelopment/ng-form-rules/wiki/conceptual-overview
 [link-model-settings]:https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
 [link-properties]:https://github.com/cknightdevelopment/ng-form-rules/wiki/properties
