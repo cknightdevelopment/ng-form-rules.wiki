@@ -25,7 +25,7 @@ We have an [extensive set of examples][link-examples] that you can interact with
 <!-- LINKS -->
 [link-readme]:https://github.com/cknightdevelopment/ng-form-rules
 [link-examples]:https://github.com/cknightdevelopment/ng-form-rules#examples
-link-conceptual-overview:https://github.com/cknightdevelopment/ng-form-rules/wiki/conceptual-overview
+[link-conceptual-overview]:https://github.com/cknightdevelopment/ng-form-rules/wiki/conceptual-overview
 [link-model-settings]:https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
 [link-properties]:https://github.com/cknightdevelopment/ng-form-rules/wiki/properties
 [link-tests]:https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
