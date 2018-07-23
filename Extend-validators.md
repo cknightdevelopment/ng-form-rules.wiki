@@ -4,7 +4,7 @@
 
 ### Extending validators
 
-[View example][sb-extend-validators]
+:zap: [View example][sb-extend-validators] :zap:
 
 You can add custom (or Angular's built in) validators alongside ones created by `ng-form-rules` based on your model settings by calling `extendValidator()` or `extendAsyncValidator()` from `ReactiveFormsRuleService`. Simply pass these functions the form control you want to extend the validators for and the validators you want to add.
 
