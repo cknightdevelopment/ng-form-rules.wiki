@@ -2,7 +2,7 @@
 
 While working with array in a form you will often want to add/push additional items to the array. However, with `ng-form-rules` you will also want to have the added items to have the configuration for the array item property in the model settings. 
 
-:information_source: We will take care of adjusting any value change subscriptions of dependency properties for you (e.g. if you have a dependency property on the 3rd item of an array)
+:information_source: We will take care of adjusting any value change subscriptions for dependency properties (e.g. if you have a dependency property on the 3rd item of an array)
 
 ### Details
 
