@@ -1,6 +1,6 @@
 ### Overview
 
-When working with arrays inside a form you will often want to add/push items to the array. When working with a [form that was created from model settings][link-create-form] you will want the new array items _take on_ your model settings. 
+When working with arrays inside a form you will often want to add/push items to the array. When working with a [form that was created from model settings][link-create-form] you will want the new array items to be _integrated_ with those model settings. 
 
 :information_source: We will take care of adjusting any value change subscriptions for dependency properties (e.g. if you have a dependency property on the 3rd item of an array)
 
