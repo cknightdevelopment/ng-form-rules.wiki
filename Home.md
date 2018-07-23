@@ -2,7 +2,9 @@
 
 Welcome to the `ng-form-rules` documentation! Before you get too far _into the weeds_ with this documentation we encourage you to first [take a look at our README][link-readme]. This will get you introduced to the library at a high level and provide information on installation, dependencies, licensing, what the library does and does not do, how to get started, etc. 
 
-### [Examples][link-examples]
+### Examples
+
+We have links to examples throughout the pages in the documentation, or you can just pick from a [list of examples][link-examples].
 
 ### Suggested Reading Plan
 
