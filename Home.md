@@ -4,7 +4,7 @@ Welcome to the `ng-form-rules` documentation! Before you get too far _into the w
 
 ### Examples
 
-We have links to examples throughout the pages in the documentation, or you can just pick from a [list of examples][link-examples].
+We have links to pertinent examples throughout the documentation, or you can just pick from a [list of our examples][link-examples].
 
 ### Suggested Reading Plan
 
