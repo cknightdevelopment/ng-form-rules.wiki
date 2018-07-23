@@ -4,7 +4,7 @@ Properties represent the form controls that will be in your Angular reactive for
 
 ### Details
 
-[View example][sb-properties]
+:zap: [View example][sb-properties] :zap:
 
 Most properties will be created by calling `property()` from `ModelSettingsBuilder`. This function takes as parameters the name of the property and an optional extension function. This extension function takes as a parameter the newly created property, which you can use to assign your property's [tests][link-tests] and other settings. The property's name is strongly typed against the property names of the type for the [model setting][link-model-settings] or parent property it belongs to.
 
