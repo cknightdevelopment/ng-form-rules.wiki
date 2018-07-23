@@ -27,6 +27,8 @@ Rules are created by calling `rule()` or `ruleAsync()` from `ModelSettingsBuilde
 
 #### Rule Group
 
+:zap: [View example][sb-rule-group] :zap: 
+
 Rule groups are created by calling `ruleGroup()` from `ModelSettingsBuilder`, which takes an array of rule sets as a parameter. Since a rule set will be either a _rule_ or a _rule group_ this means that rule groups can be nested infinitely, allowing for ultimate control and flexibility. `ruleGroup()` can also take an optional second parameter to further configure the rule group, namely whether all its rule sets must pass in order for the group itself to pass (versus just requiring one to pass).
 
  Here is pseudo-code example:
@@ -59,3 +61,4 @@ Here is how this logic would be expressed in a [model setting][link-model-settin
 [link-model-settings]:https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
 [link-dependency-properties]:https://github.com/cknightdevelopment/ng-form-rules/wiki/dependency-properties
 [sb-rule]:https://stackblitz.com/edit/ngfr-rule?file=src%2Fapp%2Fapp.component.ts
+[sb-rule-group]:https://stackblitz.com/edit/ngfr-rule-group?file=src%2Fapp%2Fapp.component.ts
