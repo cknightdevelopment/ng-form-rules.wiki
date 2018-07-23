@@ -2,6 +2,8 @@
 
 Welcome to the `ng-form-rules` documentation! Before you get too far _into the weeds_ with this documentation we encourage you to first [take a look at our README][link-readme]. This will get you introduced to the library at a high level and provide information on installation, dependencies, licensing, what the library does and does not do, how to get started, etc. 
 
+### [Examples][link-examples]
+
 ### Suggested Reading Plan
 
 After looking at the README we encourage you to read our documentation using this suggested reading plan. The topics will build on top of each other and ensure a structured and comprehensive learning process.
@@ -17,8 +19,6 @@ After looking at the README we encourage you to read our documentation using thi
 9. [Extend validators][link-extend-validators]
 10. [Tracing][link-tracing]
 11. [FAQ][link-faq]
-
-### [Examples][link-examples]
 
 <!-- LINKS -->
 [link-readme]:https://github.com/cknightdevelopment/ng-form-rules
