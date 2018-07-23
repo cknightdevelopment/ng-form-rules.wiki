@@ -8,13 +8,13 @@ A model settings object is very simple, it just has a name and an array of prope
 
 #### Adhoc
 
-[View example][sb-adhoc]
+:zap: [View example][sb-adhoc] :zap:
 
 Adhoc model settings are created by calling the static `create<T>()` function from `AdhocModelSettings<T>`. It will take a function as a parameter, which receives an instance of `ModelSettingsBuilder` and returns an array of properties. `ModelSettingsBuilder` is a helper class that is used to create [properties][link-properties] and their associated [tests][link-test], [rule sets][link-rule-sets], etc.
 
 #### Registered
 
-[View example][sb-registered]
+:zap: [View example][sb-registered] :zap:
 
 Registered model settings are created by making a class that extends `AbstractModelSettings<T>`. Your class will need to implement a function named `buildProperties()` that returns an array of properties. Your class, since it extends `AbstractModelSettings<T>`, will have an instance of `ModelSettingsBuilder` named `builder` that it can use configure your model settings.
 
