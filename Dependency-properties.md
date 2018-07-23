@@ -4,7 +4,7 @@ The validity or editability of a [property][link-properties] often depends upon 
 
 ### Setting dependency properties
 
-:zap: [View example][sb-dependency-properties]
+:zap: [View example][sb-dependency-properties] :zap:
 
 Dependency properties are configured by setting the `dependencyProperties` array on the options object when creating a rule.
 
