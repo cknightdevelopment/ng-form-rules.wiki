@@ -8,7 +8,7 @@ The following sections serve as a high level overview of each conceptual area. F
 
 #### Model settings
 
-Model settings are the top level construct in `ng-form-rules`. A model setting describes the structure and functionality of your form via properties you add to it. You will use a model settings instance to generate a `FormGroup`, which will be pre-configured with all the form controls, validators, async validators, etc. you configure. This generated form group is what you will use in your templates.
+Model settings are the top level construct in `ng-form-rules`. A model setting describes the structure and functionality of your form via properties you add to it. You will use a model settings instance to generate a `FormGroup`, which will be configured with all the form controls, validators, async validators, etc. you configure. This generated form group is what you will use in your templates.
 
 Learn more about [model settings][link-model-settings].
 
