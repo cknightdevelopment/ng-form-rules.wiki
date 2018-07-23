@@ -4,7 +4,7 @@
 
 ### Concepts
 
-The following sections serve as a high level overview of each conceptual area. For a more detailed look into each concept, please see its corresponding page.
+The following sections serve as a high level overview of each conceptual area. For a more detailed look into each concept please see its corresponding page.
 
 #### Model settings
 
