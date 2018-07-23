@@ -1,6 +1,6 @@
 ### Overview
 
-While working with array in a form you will often want to add/push additional items to the array. However, with `ng-form-rules` you will also want to have the added items to have the configuration for the array item property in the model settings. 
+When working with arrays inside a form you will often want to add/push items to the array. When [using a form based on model settings][link-create-form] you will also want to have the added items to have the configuration for the array item property in the model settings. 
 
 :information_source: We will take care of adjusting any value change subscriptions for dependency properties (e.g. if you have a dependency property on the 3rd item of an array)
 
@@ -13,3 +13,5 @@ You can add an item to a form array and have it take on your configurations by c
 3. (optional) `initialValue` - Initial value for the array item
 4. (optional) `options` - Additional options controlling how the array item is added. Currently just the index you want to insert at (default is at the end of the array)
 
+<!-- LINKS -->
+[link-create-form]:https://github.com/cknightdevelopment/ng-form-rules/wiki/Create-form-using-model-settings
