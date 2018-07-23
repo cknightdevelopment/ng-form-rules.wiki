@@ -26,6 +26,8 @@ You can also provide a name and a message (for validation tests only) for your t
 
 ### Creating tests
 
+[View example][sb-tests]
+
 Tests are created by using one of the test creation functions from `ModelSettingsBuilder`:
 
 * `validTest<T>()`
@@ -47,3 +49,4 @@ builder.editNamedTest<Person>('my-name', checkRuleSet, conditionRuleSet)
 <!-- LINKS -->
 [link-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/properties
 [link-rule-sets]: https://github.com/cknightdevelopment/ng-form-rules/wiki/rule-sets
+[sb-tests]:https://stackblitz.com/edit/ngfr-tests?file=src%2Fapp%2Fapp.component.ts
