@@ -13,7 +13,7 @@ These actions will be logged to the JavaScript console in your browser.
 
 ### How to enable tracing
 
-[View example][sb-tracing]
+:zap: [View example][sb-tracing] :zap: 
 
 To enable tracing add the `TRACE_SETTINGS_TOKEN` with a truthy value to the list of providers in your Angular module.
 
