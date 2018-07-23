@@ -4,7 +4,7 @@ When working with arrays inside a form you will often want to add/push items to 
 
 ### Details
 
-You can add an item to a form array and have it take on your configurations by calling `addArrayItemPropertyControl()` on `ReactiveFormsRuleService`. This function takes 4 parameters (2 optional):
+You can add an item to a array and have it take on your model setting configuration by calling `addArrayItemPropertyControl()` on `ReactiveFormsRuleService`. This function takes 4 parameters (2 optional):
 
 1. `property` - Instance of the `ArrayItemProperty<T>` for the array item you are adding. This can be retrieved by getting the property you are wanting from an instance of the model settings being used by the form.
 2. `parentFormArray` - `FormArray` instance you want the array item added to
