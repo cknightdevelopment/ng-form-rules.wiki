@@ -4,7 +4,7 @@ When working with arrays inside a form you will often want to add/push items to 
 
 ### Details
 
-:zap: [View example][sb-add-array-item]
+:zap: [View example][sb-add-array-item] :zap: 
 
 You can add an item to a array and have it take on your model setting configuration by calling `addArrayItemPropertyControl()` on `ReactiveFormsRuleService`. This function takes 4 parameters (2 optional):
 
