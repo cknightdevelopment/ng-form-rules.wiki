@@ -4,6 +4,8 @@ To use [Angular reactive forms][link-reactive-forms] the necessary `FormGroup`, 
 
 ### Details
 
+:zap: [View example][sb-create-form] :zap: 
+
 Creating form controls from your model settings is accomplished by calling `createFormGroup()` from `ReactiveFormsRuleService`. This function takes an instance of model settings (or the name of a registered model setting) and an initial value (optional) for the form.
 
 ```typescript
@@ -37,3 +39,4 @@ This creates the root `FormGroup` to use in your template, which contains form c
 [link-tests]: https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
 [link-dependency-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/dependency-properties
 [link-extend-validators]: https://github.com/cknightdevelopment/ng-form-rules/wiki/extend-validators
+[sb-create-form]:https://stackblitz.com/edit/ngfr-create-form?file=src%2Fapp%2Fapp.component.ts
