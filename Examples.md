@@ -1,5 +1,5 @@
-* [add-array-item](https://stackblitz.com/edit/ngfr-add-array-item)
-* [create-form](https://stackblitz.com/edit/ngfr-create-form)
+* [Add array item](https://stackblitz.com/edit/ngfr-add-array-item)
+* [Create form](https://stackblitz.com/edit/ngfr-create-form)
 * [Rule group](https://stackblitz.com/edit/ngfr-rule-group)
 * [Rule](https://stackblitz.com/edit/ngfr-rule)
 * [Tests](https://stackblitz.com/edit/ngfr-tests)
