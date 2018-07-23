@@ -4,6 +4,8 @@ The validity or editability of a [property][link-properties] often depends upon 
 
 ### Setting dependency properties
 
+[View example][sb-dependency-properties]
+
 Dependency properties are configured by setting the `dependencyProperties` array on the options object when creating a rule.
 
 ```typescript
@@ -63,3 +65,4 @@ Car array item's make depends on job title: `dependencyProperties: ['../job.titl
 <!-- LINKS -->
 [link-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/Properties
 [link-tests]: https://github.com/cknightdevelopment/ng-form-rules/wiki/tests
+[sb-dependency-properties]:https://stackblitz.com/edit/ngfr-dependency-properties?file=src%2Fapp%2Fapp.component.ts
