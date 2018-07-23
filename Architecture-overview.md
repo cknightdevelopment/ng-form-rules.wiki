@@ -20,7 +20,7 @@ Learn more about [properties][link-properties].
 
 #### Tests
 
-Tests dictate if a property is valid and/or editable. Each property can have a group of tests that control its validity and a group of tests that control its editability. These tests listen for value changes and execute the test's rule set(s). If the property's validation tests fail then its form control is marked as invalid and the control's `errors` value is updated with the tests validation message information. If the property's editability tests fail then its control is disabled.
+Tests dictate if a property is valid and/or editable. Each property can have a group of tests that control its validity and a group of tests that control its editability. These tests listen for value changes and execute the test's rule set(s). If the property's validation tests fail then its form control is marked as invalid and the control's `errors` value is updated with the tests validation information. If the property's editability tests fail then its control is disabled.
 
 Learn more about [tests][link-tests].
 
