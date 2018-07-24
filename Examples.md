@@ -6,7 +6,7 @@
 * [Getting started](https://stackblitz.com/edit/ngfr-getting-started)
 * [Properties](https://stackblitz.com/edit/ngfr-properties)
 * [Registered settings](https://stackblitz.com/edit/ngfr-registered-settings)
-* [Rracing](https://stackblitz.com/edit/ngfr-tracing)
+* [Tracing](https://stackblitz.com/edit/ngfr-tracing)
 * [Rule group](https://stackblitz.com/edit/ngfr-rule-group)
 * [Rule](https://stackblitz.com/edit/ngfr-rule)
 * [Tests](https://stackblitz.com/edit/ngfr-tests)
