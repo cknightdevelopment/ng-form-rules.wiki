@@ -2,6 +2,8 @@
 
 Tests dictate if a [property][link-properties] is valid and/or editable. If you want logic controlling a form control's validity or editability you will add tests to its corresponding property. A property has two arrays of tests, validity tests and editability tests. 
 
+### Details
+
 Each test has a `check` rule set and an optional `condition` rule set (we have an [entire page covering rule sets][link-rule-sets]). The `check` rule set determines if the test passes, and the `condition` rule set determines if the `check` rule set should be executed at all. If the `condition` rule set does not pass, then the `check` rule set will not be executed and will automatically pass. 
 
 You can also provide a name and a message (for validation tests only) for your tests. These will be used by Angular reactive forms when a property's form control fails validation. The `errors` object for the form control will use the name and message for the failed test(s). Here is an example of what the `errors` object could look like for a property:
