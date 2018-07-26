@@ -24,7 +24,7 @@ You can also provide a name and a message (for validation tests only) for your t
 }
 ```
 
-:information_source: If you do not provide a name for a test it will be named either `"validTestX"` or `"editTestX"`, where `X` is the ordinal number of the test (e.g. `"validTest0"`)
+:information_source: If you do not provide a name for a test it will be named either `"validTestX"` or `"editTestX"`, where `X` is the test's ordinal number (e.g. `"validTest0"`)
 
 ### Creating tests
 
