@@ -7,6 +7,7 @@
 * [Properties](https://stackblitz.com/edit/ngfr-properties)
 * [Registered settings](https://stackblitz.com/edit/ngfr-registered-settings)
 * [Tracing](https://stackblitz.com/edit/ngfr-tracing)
+* [Registration form](https://stackblitz.com/edit/ngfr-registration-form)
 * [Rule group](https://stackblitz.com/edit/ngfr-rule-group)
 * [Rule](https://stackblitz.com/edit/ngfr-rule)
 * [Tests](https://stackblitz.com/edit/ngfr-tests)
