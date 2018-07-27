@@ -23,7 +23,7 @@ After looking at the README we encourage you to read our documentation using thi
 
 <!-- LINKS -->
 [link-readme]:https://github.com/cknightdevelopment/ng-form-rules
-[link-examples]:https://github.com/cknightdevelopment/ng-form-rules/wiki/examples
+[link-examples]:https://github.com/cknightdevelopment/ng-form-rules/wiki/examples-list
 [link-conceptual-overview]:https://github.com/cknightdevelopment/ng-form-rules/wiki/conceptual-overview
 [link-model-settings]:https://github.com/cknightdevelopment/ng-form-rules/wiki/model-settings
 [link-properties]:https://github.com/cknightdevelopment/ng-form-rules/wiki/properties
