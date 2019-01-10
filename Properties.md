@@ -14,6 +14,8 @@ If a property is an array you will assign its `arrayItemProperty` to an instance
 
 #### `updateOn` support
 
+:zap: [View example][sb-updateon] :zap:
+
 Properties support [Angular's updateOn functionality](https://angular.io/guide/form-validation#note-on-performance) to allow for more fine grain control on which events cause a property's validation and/or editability tests to execute. Test execution can be delayed by setting a property's `updateOn` property from `'change'` (default) to `'submit'` or `'blur'`.
 
 ### Value change subscription options
@@ -47,6 +49,7 @@ For each of these levels two options can be configured:
 [link-dependency-properties]: https://github.com/cknightdevelopment/ng-form-rules/wiki/dependency-properties
 [sb-properties]:https://stackblitz.com/edit/ngfr-properties?file=src%2Fapp%2Fapp.component.ts
 [sb-value-change-subscription-options]:https://stackblitz.com/edit/ngfr-value-change-subscription-options?file=src%2Fapp%2Fapp.component.ts
+[sb-updateon]:https://stackblitz.com/edit/ngfr-getting-started-gdszjq?file=src%2Fapp%2Fapp.component.ts
 
 
 
