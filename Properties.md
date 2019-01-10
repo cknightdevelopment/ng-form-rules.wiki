@@ -18,6 +18,8 @@ If a property is an array you will assign its `arrayItemProperty` to an instance
 
 Properties support [Angular's updateOn functionality](https://angular.io/guide/form-validation#note-on-performance) to allow for more fine grain control on which events cause a property's validation and/or editability tests to execute. Test execution can be delayed by setting a property's `updateOn` property from `'change'` (default) to `'submit'` or `'blur'`.
 
+_Note: Tests will always run at least once when the form loads no matter what value is set for `updateOn`. For more details see this [Angular GitHub issue][link-angular-issue]_
+
 ### Value change subscription options
 
 :information_source: We encourage you to first learn about [tests][link-tests] and [rule sets][link-rule-sets] before continuing on to this section.
@@ -50,6 +52,7 @@ For each of these levels two options can be configured:
 [sb-properties]:https://stackblitz.com/edit/ngfr-properties?file=src%2Fapp%2Fapp.component.ts
 [sb-value-change-subscription-options]:https://stackblitz.com/edit/ngfr-value-change-subscription-options?file=src%2Fapp%2Fapp.component.ts
 [sb-updateon]:https://stackblitz.com/edit/ngfr-getting-started-gdszjq?file=src%2Fapp%2Fapp.component.ts
+[link-angular-issue]:https://github.com/angular/angular/issues/27938
 
 
 
