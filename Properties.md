@@ -12,6 +12,10 @@ If the property is a complex property (e.g. person object with name and age prop
 
 If a property is an array you will assign its `arrayItemProperty` to an instance of `ArrayItemProperty<T>`, which is created by calling `arrayItemProperty()` from `ModelSettingsBuilder`. This function is exactly the same as `property()` except that it does not take a property name as a parameter. This is because an array item does not have a name, but rather is just located at an index within the array it belongs to.
 
+#### `updateOn` support
+
+Properties support [Angular's updateOn functionality](https://angular.io/guide/form-validation#note-on-performance) to allow for more fine grain control on which events cause a property's validation and/or editability tests to execute. Test execution can be delayed by setting a property's `updateOn` property from `'change'` (default) to `'submit'` or `'blur'`.
+
 ### Value change subscription options
 
 :information_source: We encourage you to first learn about [tests][link-tests] and [rule sets][link-rule-sets] before continuing on to this section.
