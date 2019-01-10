@@ -12,3 +12,4 @@
 * [Tracing](https://stackblitz.com/edit/ngfr-tracing)
 * [Tests](https://stackblitz.com/edit/ngfr-tests)
 * [Value change subscription options](https://stackblitz.com/edit/ngfr-value-change-subscription-options)
+* [`updateOn` support](https://stackblitz.com/edit/ngfr-getting-started-gdszjq)
